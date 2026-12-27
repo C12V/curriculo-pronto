@@ -1,0 +1,181 @@
+.a4-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  background: #ffffff;
+  color: #111827;
+  padding: 16mm 18mm;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 10.2pt;
+  line-height: 1.42;
+}
+
+.cv-header {
+  border-bottom: 2px solid #1d4ed8;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.cv-name {
+  font-size: 20pt;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cv-role {
+  font-size: 11.5pt;
+  color: #1d4ed8;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.cv-contact {
+  margin-top: 6px;
+  font-size: 9pt;
+  color: #475569;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.cv-section {
+  margin-bottom: 14px;
+}
+
+.cv-section-title {
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1e293b;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 3px;
+  margin-bottom: 8px;
+}
+
+.cv-entry {
+  margin-bottom: 9px;
+}
+
+.cv-entry-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.cv-entry-sub {
+  font-size: 9.2pt;
+  color: #475569;
+  margin-bottom: 3px;
+}
+
+.cv-entry-desc {
+  white-space: pre-wrap;
+  font-size: 9.6pt;
+}
+
+.cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cv-tag {
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 9pt;
+}
+
+.template-modern {
+  display: grid;
+  grid-template-columns: 62mm 1fr;
+  padding: 0;
+}
+
+.template-modern .cv-sidebar {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 16mm 10mm;
+}
+
+.template-modern .cv-sidebar .cv-name {
+  color: #ffffff;
+  font-size: 16pt;
+}
+
+.template-modern .cv-sidebar .cv-role {
+  color: #93c5fd;
+  font-size: 10pt;
+}
+
+.template-modern .cv-sidebar .cv-contact {
+  color: #cbd5e1;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.template-modern .cv-sidebar .cv-section-title {
+  color: #93c5fd;
+  border-bottom-color: #334155;
+  margin-top: 14px;
+}
+
+.template-modern .cv-sidebar .cv-tag {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.template-modern .cv-main {
+  padding: 16mm 14mm;
+}
+
+.template-compact {
+  padding: 12mm 14mm;
+  font-size: 9.4pt;
+  line-height: 1.3;
+}
+
+.template-compact .cv-header {
+  border-bottom-width: 1px;
+  border-bottom-color: #334155;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+}
+
+.template-compact .cv-section {
+  margin-bottom: 9px;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+  .workspace {
+    padding: 0;
+    max-width: none;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .split-view {
+    display: block;
+  }
+  .preview-pane {
+    display: block;
+    padding: 0;
+  }
+  .a4-sheet {
+    box-shadow: none;
+    margin: 0;
+    width: 210mm;
+    min-height: 297mm;
+  }
+}

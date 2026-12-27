@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo Pronto</title>
+  <link rel="stylesheet" href="css/editor.css">
+  <link rel="stylesheet" href="css/print-templates.css">
+</head>
+<body>
+  <div class="workspace">
+    <header class="topbar no-print">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <div>
+          <h1>Currículo Pronto</h1>
+          <p class="subtitle">Editor A4 em tempo real e compatível com ATS</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <select id="select-template" aria-label="Modelo de currículo">
+          <option value="classic">Modelo Clássico</option>
+          <option value="modern">Modelo Moderno Lateral</option>
+          <option value="compact">Modelo Minimalista Compacto</option>
+        </select>
+        <button id="btn-export-json" class="btn" type="button">Backup JSON</button>
+        <button id="btn-import-json" class="btn" type="button">Restaurar JSON</button>
+        <button id="btn-print" class="btn btn-primary" type="button">Salvar PDF / Imprimir</button>
+        <input id="file-import-json" type="file" accept=".json,application/json" hidden>
+      </div>
+    </header>
+
+    <div class="split-view">
+      <aside class="editor-pane no-print" aria-label="Formulário do currículo">
+        <section class="card checklist-card">
+          <h2>Checklist de qualidade</h2>
+          <ul id="quality-checklist" class="checklist"></ul>
+        </section>
+
+        <section class="card">
+          <h2>Contato</h2>
+          <div class="field-grid">
+            <label>Nome completo<input id="f-name" type="text" maxlength="100"></label>
+            <label>Cargo / Título<input id="f-role" type="text" maxlength="100"></label>
+            <label>E-mail<input id="f-email" type="email" maxlength="120"></label>
+            <label>Telefone<input id="f-phone" type="text" maxlength="40"></label>
+            <label>Cidade / Estado<input id="f-location" type="text" maxlength="80"></label>
+            <label>LinkedIn ou Portfólio<input id="f-link" type="text" maxlength="160" placeholder="https://linkedin.com/in/..."></label>
+          </div>
+          <label class="mt-8">
+            Resumo profissional
+            <textarea id="f-summary" rows="3" maxlength="800"></textarea>
+          </label>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>Ordem das seções</h2>
+          </div>
+          <div id="section-order-list" class="order-list"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>Experiência</h2>
+            <button id="btn-add-exp" class="btn" type="button">Adicionar</button>
+          </div>
+          <div id="list-exp" class="items-stack"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>Formação</h2>
+            <button id="btn-add-edu" class="btn" type="button">Adicionar</button>
+          </div>
+          <div id="list-edu" class="items-stack"></div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <h2>Projetos</h2>
+            <button id="btn-add-proj" class="btn" type="button">Adicionar</button>
+          </div>
+          <div id="list-proj" class="items-stack"></div>
+        </section>
+
+        <section class="card">
+          <h2>Habilidades e Idiomas</h2>
+          <label>
+            Habilidades (separadas por vírgula)
+            <input id="f-skills" type="text" maxlength="400">
+          </label>
+          <label class="mt-8">
+            Idiomas (separados por vírgula)
+            <input id="f-languages" type="text" maxlength="200">
+          </label>
+        </section>
+      </aside>
+
+      <main class="preview-pane" aria-label="Pré-visualização A4">
+        <article id="resume-preview" class="a4-sheet template-classic"></article>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast no-print" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
