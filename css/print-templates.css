@@ -2,16 +2,17 @@
   width: 210mm;
   min-height: 297mm;
   background: #ffffff;
-  color: #111827;
+  color: #18181b;
   padding: 16mm 18mm;
-  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+  border: 1px solid #d7d2c8;
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.1);
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   font-size: 10.2pt;
   line-height: 1.42;
 }
 
 .cv-header {
-  border-bottom: 2px solid #1d4ed8;
+  border-bottom: 2px solid #18181b;
   padding-bottom: 10px;
   margin-bottom: 14px;
 }
@@ -19,12 +20,12 @@
 .cv-name {
   font-size: 20pt;
   font-weight: 700;
-  color: #0f172a;
+  color: #18181b;
 }
 
 .cv-role {
-  font-size: 11.5pt;
-  color: #1d4ed8;
+  font-size: 11.2pt;
+  color: #4b4740;
   font-weight: 600;
   margin-top: 2px;
 }
